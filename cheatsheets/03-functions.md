@@ -71,4 +71,4 @@ let fifty = { let x = 7; x * x + 1 };
 
 ## Related
 - Exercise: [learn/p01-foundations/03-functions](../learn/p01-foundations/03-functions)
-- Previous: [02 Types](02-types.md). Next: 04 control flow
+- Previous: [02 Types](02-types.md). Next: [04 Control flow](04-control-flow.md)
