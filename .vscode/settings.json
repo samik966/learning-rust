@@ -9,7 +9,8 @@
     "learn/p01-foundations/02-types/Cargo.toml",
     "learn/p01-foundations/03-functions/Cargo.toml",
     "learn/p01-foundations/04-control-flow/Cargo.toml",
-    "learn/p01-foundations/05-structs/Cargo.toml"
+    "learn/p01-foundations/05-structs/Cargo.toml",
+    "learn/p01-foundations/practice-01/Cargo.toml"
   ],
 
   "[rust]": {
