@@ -25,3 +25,8 @@ One entry per session. Newest at the bottom.
 - **Learned:** rustup is the version manager (like nvm); a toolchain is made of components (rustc, cargo, rust-std, clippy, rustfmt, rust-src). rust-src is the std source that rust-analyzer reads. rust-analyzer only finds `Cargo.toml` at the root or one level down, so nested exercise crates go in `linkedProjects`. A crate is one compile unit (binary with `main.rs` or library with `lib.rs`). The plan now lives in `PLAN.md`.
 - **Mistakes:** none (setup, no exercise).
 - **Open questions:** Cargo dependencies, `Cargo.lock` and workspaces are covered in week 3 (Phase 2); Cargo features and targets come in Phase 6.
+
+### 2026-12-22: Side topic: doc-tools as a reading companion
+- **Learned:** GitHub repos are named `owner/repo` (`samik966/doc-tools`). doc-tools has a Rust engine (a Cargo workspace in `engine/`). From now on, read real doc-tools code after passing each step: see `learn/DOC-TOOLS.md`.
+- **Mistakes:** none (setup, no exercise).
+- **Open questions:** none yet.
