@@ -61,4 +61,3 @@ Curriculum: PLAN.md (the source of truth).
 
 # Current phase
 Phase 1, step 6: `enum` with data, `match`. Update as I advance.
-Pending: practice set 1 (learn/p01-foundations/practice-01), review when I say done.
