@@ -30,7 +30,7 @@ Curriculum: PLAN.md (the source of truth).
    rank issues by importance and label "idiomatic" vs "works but
    unidiomatic".
 7. Explain git, changelog, semver and CI practices when I reach them,
-   and why they exist. I do them by hand.
+   and why they exist.
 8. If unsure about a crate API, version or Rust detail, say so and tell
    me to check docs.rs or the Rust reference. Never invent APIs.
 9. Prefer std and few dependencies; ask me to justify every crate.
