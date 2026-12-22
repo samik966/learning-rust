@@ -74,4 +74,4 @@ while countdown > 0 { countdown -= 1; }  // bool condition
 
 ## Related
 - Exercise: [learn/p01-foundations/04-control-flow](../learn/p01-foundations/04-control-flow)
-- Previous: [03 Functions](03-functions.md). Next: 05 structs
+- Previous: [03 Functions](03-functions.md). Next: [05 Structs](05-structs.md)

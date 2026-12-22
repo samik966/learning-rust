@@ -8,7 +8,8 @@
     "learn/p01-foundations/01-immutability/Cargo.toml",
     "learn/p01-foundations/02-types/Cargo.toml",
     "learn/p01-foundations/03-functions/Cargo.toml",
-    "learn/p01-foundations/04-control-flow/Cargo.toml"
+    "learn/p01-foundations/04-control-flow/Cargo.toml",
+    "learn/p01-foundations/05-structs/Cargo.toml"
   ],
 
   "[rust]": {

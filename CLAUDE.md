@@ -41,4 +41,4 @@ Curriculum: PLAN.md (the source of truth).
 - Append to learn/LEARNING.md: concepts learned, mistakes, open questions.
 
 # Current phase
-Phase 1, step 5: `struct`, `impl`, methods, `&self`. Update as I advance.
+Phase 1, step 6: `enum` with data, `match`. Update as I advance.
