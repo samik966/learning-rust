@@ -75,7 +75,11 @@ fn q5() {
 // 6. `loop` with a `break` value.
 // TODO: write `fn first_power_of_3_at_least(n: u32) -> u32`.
 //       Use `loop` and `break value`: no `while`, no `for`.
-//       Powers of 3: 1, 3, 9, 27, 81, 243, ...
+//       It returns the SMALLEST power of 3 that is >= n.
+//       Powers of 3 (start at 1, multiply by 3): 1, 3, 9, 27, 81, 243, ...
+//       Examples: n = 1 gives 1, n = 2 gives 3, n = 3 gives 3,
+//                 n = 10 gives 27, n = 100 gives 243.
+//       Same idea as step 4 task 4, with 3 instead of 2 and n instead of 1000.
 fn q6() {
     // TODO: print first_power_of_3_at_least(100). Expect 243.
     // TODO: print first_power_of_3_at_least(1).   Expect 1.
