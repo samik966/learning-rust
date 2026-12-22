@@ -41,4 +41,4 @@ Curriculum: PLAN.md (the source of truth).
 - Append to learn/LEARNING.md: concepts learned, mistakes, open questions.
 
 # Current phase
-Phase 1, step 3: functions, last-expression return, no `;`. Update as I advance.
+Phase 1, step 4: control flow, ranges, `loop`. Update as I advance.

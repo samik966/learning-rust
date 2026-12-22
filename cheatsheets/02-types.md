@@ -67,4 +67,4 @@ let byte = x as u8;                   // 44, silently wrong
 
 ## Related
 - Exercise: [learn/p01-foundations/02-types](../learn/p01-foundations/02-types)
-- Previous: [01 Immutability](01-immutability.md). Next: 03 functions
+- Previous: [01 Immutability](01-immutability.md). Next: [03 Functions](03-functions.md)

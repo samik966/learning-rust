@@ -30,3 +30,8 @@ One entry per session. Newest at the bottom.
 - **Learned:** GitHub repos are named `owner/repo` (`samik966/doc-tools`). doc-tools has a Rust engine (a Cargo workspace in `engine/`). From now on, read real doc-tools code after passing each step: see `learn/DOC-TOOLS.md`.
 - **Mistakes:** none (setup, no exercise).
 - **Open questions:** none yet.
+
+### 2026-12-22: Phase 1, step 3: functions, last-expression return
+- **Learned:** Every parameter and the return type must be written in the signature. A function returns its last expression when that expression has no `;`. Adding `;` makes it a statement, so the body returns `()` and the compiler reports `expected i32, found ()`. `()` is the unit type, an empty tuple, used where JS uses `void`. Any block can be used as a value with `let y = { ... };`. Several values can be returned in a tuple and destructured at the call site. A function with no `->` returns `()`.
+- **Mistakes:** Wrote `n * n` where `n * 2` was meant, which printed 441 instead of 42. Defined every function inside `main`. That compiles, but nothing outside `main` can use or test them, so they were moved to top level. Described `()` as "void/undefined". It is closer to `void`: it is a real value, not a missing one.
+- **Open questions:** Can a function be called inside `println!`? Yes, as a positional argument: `println!("{}", f(x))`. Inline `{f(x)}` is not allowed, only plain variable names. `return` for early exits comes with `if` in step 4. Rounding floats for display (`97.88000000000001`) comes with formatting.

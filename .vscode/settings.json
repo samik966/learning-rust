@@ -6,7 +6,8 @@
   // Exercise crates are deeper, so list each one here as you create it.
   "rust-analyzer.linkedProjects": [
     "learn/p01-foundations/01-immutability/Cargo.toml",
-    "learn/p01-foundations/02-types/Cargo.toml"
+    "learn/p01-foundations/02-types/Cargo.toml",
+    "learn/p01-foundations/03-functions/Cargo.toml"
   ],
 
   "[rust]": {
